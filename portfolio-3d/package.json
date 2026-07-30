@@ -10,7 +10,7 @@
     "lint": "eslint . --ext ts,tsx"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.9.0",
+    "@hookform/resolvers": "^3.9.0",d
     "@react-three/drei": "^9.109.0",
     "@react-three/fiber": "^8.16.8",
     "@react-three/postprocessing": "^2.16.2",
