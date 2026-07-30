@@ -1,6 +1,7 @@
 {
   "name": "portfolio-3d",
   "private": true,
+  "homepage": "https://portfolio-5pyo.vercel.app/",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
